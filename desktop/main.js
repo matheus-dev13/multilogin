@@ -634,9 +634,6 @@ ipcMain.handle('launch-profile', async (event, profile) => {
       '--user-data-dir=' + profileDir,
       '--no-first-run',
       '--no-default-browser-check',
-      '--disable-default-apps',
-      '--disable-sync',
-      '--disable-background-networking',
       '--window-size=' + (profile.screen_w || 1280) + ',' + (profile.screen_h || 800)
     ];
     if (profile.user_agent) {
